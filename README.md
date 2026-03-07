@@ -34,6 +34,10 @@ Il s’inscrit dans le cadre du cours suivi sur la plateforme MLIAEdu.
 
 ---
 
+## VIDEO DEMO : 
+
+
+
 ##  Conclusion  :
 
 Ce TP permet de comprendre en profondeur les mécanismes d’optimisation des performances dans Hibernate et JPA.
