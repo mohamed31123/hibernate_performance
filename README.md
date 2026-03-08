@@ -38,6 +38,11 @@ Il s’inscrit dans le cadre du cours suivi sur la plateforme MLIAEdu.
 
 
 
+https://github.com/user-attachments/assets/7b237d25-d26b-4c56-ba1f-6b701b67221a
+
+
+
+
 ##  Conclusion  :
 
 Ce TP permet de comprendre en profondeur les mécanismes d’optimisation des performances dans Hibernate et JPA.
